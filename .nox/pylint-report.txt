@@ -1,3 +1,14 @@
+************* Module OpenStudioLandscapes.Ayon.definitions
+src/OpenStudioLandscapes/Ayon/definitions.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+src/OpenStudioLandscapes/Ayon/definitions.py:12:0: W1203: Use lazy % formatting in logging functions (logging-fstring-interpolation)
+************* Module OpenStudioLandscapes.Ayon.constants
+src/OpenStudioLandscapes/Ayon/constants.py:14:5: W0511: TODO: Import directly (no need for conditional) when `python_requires = >= 3.8` (fixme)
+src/OpenStudioLandscapes/Ayon/constants.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+src/OpenStudioLandscapes/Ayon/constants.py:38:4: C0103: Constant name "fill" doesn't conform to UPPER_CASE naming style (invalid-name)
+************* Module OpenStudioLandscapes.Ayon
+src/OpenStudioLandscapes/Ayon/__init__.py:1:0: C0103: Module name "Ayon" doesn't conform to snake_case naming style (invalid-name)
+************* Module OpenStudioLandscapes.Ayon._definitions_with_upstream_specs
+src/OpenStudioLandscapes/Ayon/_definitions_with_upstream_specs.py:1:0: C0114: Missing module docstring (missing-module-docstring)
 ************* Module OpenStudioLandscapes.Ayon.assets
 src/OpenStudioLandscapes/Ayon/assets.py:289:1: W0511: Todo: (fixme)
 src/OpenStudioLandscapes/Ayon/assets.py:530:17: W0511: Todo: (fixme)
@@ -11,17 +22,18 @@ src/OpenStudioLandscapes/Ayon/assets.py:270:9: W1514: Using open without explici
 src/OpenStudioLandscapes/Ayon/assets.py:308:0: R0914: Too many local variables (39/15) (too-many-locals)
 src/OpenStudioLandscapes/Ayon/assets.py:566:9: W1514: Using open without explicitly specifying an encoding (unspecified-encoding)
 src/OpenStudioLandscapes/Ayon/assets.py:308:0: R0915: Too many statements (61/50) (too-many-statements)
-************* Module OpenStudioLandscapes.Ayon.definitions
-src/OpenStudioLandscapes/Ayon/definitions.py:1:0: C0114: Missing module docstring (missing-module-docstring)
-src/OpenStudioLandscapes/Ayon/definitions.py:12:0: W1203: Use lazy % formatting in logging functions (logging-fstring-interpolation)
-************* Module OpenStudioLandscapes.Ayon.constants
-src/OpenStudioLandscapes/Ayon/constants.py:14:5: W0511: TODO: Import directly (no need for conditional) when `python_requires = >= 3.8` (fixme)
-src/OpenStudioLandscapes/Ayon/constants.py:1:0: C0114: Missing module docstring (missing-module-docstring)
-src/OpenStudioLandscapes/Ayon/constants.py:38:4: C0103: Constant name "fill" doesn't conform to UPPER_CASE naming style (invalid-name)
-************* Module OpenStudioLandscapes.Ayon._definitions_with_upstream_specs
-src/OpenStudioLandscapes/Ayon/_definitions_with_upstream_specs.py:1:0: C0114: Missing module docstring (missing-module-docstring)
-************* Module OpenStudioLandscapes.Ayon
-src/OpenStudioLandscapes/Ayon/__init__.py:1:0: C0103: Module name "Ayon" doesn't conform to snake_case naming style (invalid-name)
+************* Module OpenStudioLandscapes.Ayon.doc.readme
+src/OpenStudioLandscapes/Ayon/doc/readme.py:99:0: C0301: Line too long (122/100) (line-too-long)
+src/OpenStudioLandscapes/Ayon/doc/readme.py:100:0: C0301: Line too long (109/100) (line-too-long)
+src/OpenStudioLandscapes/Ayon/doc/readme.py:101:0: C0301: Line too long (101/100) (line-too-long)
+src/OpenStudioLandscapes/Ayon/doc/readme.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+src/OpenStudioLandscapes/Ayon/doc/readme.py:6:0: C0116: Missing function or method docstring (missing-function-docstring)
+src/OpenStudioLandscapes/Ayon/doc/readme.py:28:8: C2801: Unnecessarily calls dunder method __str__. Use str built-in function. (unnecessary-dunder-call)
+src/OpenStudioLandscapes/Ayon/doc/readme.py:38:8: C2801: Unnecessarily calls dunder method __str__. Use str built-in function. (unnecessary-dunder-call)
+src/OpenStudioLandscapes/Ayon/doc/readme.py:48:8: C2801: Unnecessarily calls dunder method __str__. Use str built-in function. (unnecessary-dunder-call)
+src/OpenStudioLandscapes/Ayon/doc/readme.py:84:8: C2801: Unnecessarily calls dunder method __str__. Use str built-in function. (unnecessary-dunder-call)
+src/OpenStudioLandscapes/Ayon/doc/readme.py:115:8: C2801: Unnecessarily calls dunder method __str__. Use str built-in function. (unnecessary-dunder-call)
+src/OpenStudioLandscapes/Ayon/doc/readme.py:134:8: C2801: Unnecessarily calls dunder method __str__. Use str built-in function. (unnecessary-dunder-call)
 ************* Module OpenStudioLandscapes.Ayon.config.models
 src/OpenStudioLandscapes/Ayon/config/models.py:98:5: W0511: Todo: (fixme)
 src/OpenStudioLandscapes/Ayon/config/models.py:106:5: W0511: Todo: (fixme)
@@ -43,19 +55,7 @@ src/OpenStudioLandscapes/Ayon/config/models.py:197:8: W1203: Use lazy % formatti
 src/OpenStudioLandscapes/Ayon/config/models.py:201:8: W1203: Use lazy % formatting in logging functions (logging-fstring-interpolation)
 src/OpenStudioLandscapes/Ayon/config/models.py:6:0: C0411: third party import "pydantic.Field" should be placed before first party import "OpenStudioLandscapes.engine.config.models.FeatureBaseModel"  (wrong-import-order)
 src/OpenStudioLandscapes/Ayon/config/models.py:11:0: C0412: Imports from package OpenStudioLandscapes are not grouped (ungrouped-imports)
-************* Module OpenStudioLandscapes.Ayon.doc.readme
-src/OpenStudioLandscapes/Ayon/doc/readme.py:99:0: C0301: Line too long (122/100) (line-too-long)
-src/OpenStudioLandscapes/Ayon/doc/readme.py:100:0: C0301: Line too long (109/100) (line-too-long)
-src/OpenStudioLandscapes/Ayon/doc/readme.py:101:0: C0301: Line too long (101/100) (line-too-long)
-src/OpenStudioLandscapes/Ayon/doc/readme.py:1:0: C0114: Missing module docstring (missing-module-docstring)
-src/OpenStudioLandscapes/Ayon/doc/readme.py:6:0: C0116: Missing function or method docstring (missing-function-docstring)
-src/OpenStudioLandscapes/Ayon/doc/readme.py:28:8: C2801: Unnecessarily calls dunder method __str__. Use str built-in function. (unnecessary-dunder-call)
-src/OpenStudioLandscapes/Ayon/doc/readme.py:38:8: C2801: Unnecessarily calls dunder method __str__. Use str built-in function. (unnecessary-dunder-call)
-src/OpenStudioLandscapes/Ayon/doc/readme.py:48:8: C2801: Unnecessarily calls dunder method __str__. Use str built-in function. (unnecessary-dunder-call)
-src/OpenStudioLandscapes/Ayon/doc/readme.py:84:8: C2801: Unnecessarily calls dunder method __str__. Use str built-in function. (unnecessary-dunder-call)
-src/OpenStudioLandscapes/Ayon/doc/readme.py:115:8: C2801: Unnecessarily calls dunder method __str__. Use str built-in function. (unnecessary-dunder-call)
-src/OpenStudioLandscapes/Ayon/doc/readme.py:134:8: C2801: Unnecessarily calls dunder method __str__. Use str built-in function. (unnecessary-dunder-call)
 
 ------------------------------------------------------------------
-Your code has been rated at 8.03/10 (previous run: 8.17/10, -0.14)
+Your code has been rated at 8.03/10 (previous run: 6.48/10, +1.56)
 
